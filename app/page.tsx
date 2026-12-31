@@ -1034,7 +1034,7 @@ export default function ResQPlateApp() {
           <img src="/bvdu-logo.jpeg" alt="Bharati Vidyapeeth Crest" className="h-20 w-20 sm:h-24 sm:w-24 object-contain" />
         </div>
         <div className="leading-tight space-y-1 text-center">
-          <div style={{ fontFamily: "Algerian, Georgia, serif" }} className="text-2xl sm:text-3xl font-bold text-[#C40000] tracking-wide whitespace-nowrap">
+          <div style={{ fontFamily: "Algerian, Georgia, serif" }} className="text-2xl sm:text-3xl font-bold text-[#C40000] tracking-wide sm:whitespace-nowrap">
             BHARATI VIDYAPEETH
           </div>
           <div className="font-serif text-sm sm:text-lg font-bold text-[#8B0000]">
@@ -1043,7 +1043,7 @@ export default function ResQPlateApp() {
           <div className="text-xs sm:text-sm font-extrabold text-[#1F1A17] pt-0.5">
             Founder Chancellor: Dr. Patangrao Kadam
           </div>
-          <div className="text-[10px] sm:text-[11px] font-semibold text-[#394B6B] whitespace-nowrap">
+          <div className="text-[10px] sm:text-[11px] font-semibold text-[#394B6B] leading-snug md:whitespace-nowrap">
             Accredited with &apos;A++&apos; Grade (2024) by NAAC | Category-I University Status by UGC | AACSB Member
           </div>
         </div>
@@ -1225,6 +1225,7 @@ export default function ResQPlateApp() {
     </div>
   );
 }
+
 
 
 
