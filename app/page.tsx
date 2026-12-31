@@ -1025,52 +1025,57 @@ export default function ResQPlateApp() {
           </section>
         )}
       </main>
-<footer className="max-w-6xl mx-auto px-4 sm:px-6 mt-12 mb-6">
-  <div className="rounded-3xl bg-white border border-[#D5DFEF] border-t-4 border-t-[#0B2C6B] shadow-sm px-4 py-6 sm:px-8 sm:py-7 text-center space-y-4">
-    <div className="flex flex-col md:flex-row items-center justify-center md:justify-between gap-5">
-      <img src="/bvdu-logo.jpeg" alt="Bharati Vidyapeeth Crest" className="h-20 w-20 sm:h-24 sm:w-24 object-contain shrink-0" />
-      <div className="leading-tight space-y-0.5">
-        <div style={{ fontFamily: "Algerian, Georgia, serif" }} className="text-xl sm:text-3xl font-bold text-[#C40000] tracking-wide">
-          BHARATI VIDYAPEETH
+<footer className="max-w-6xl mx-auto px-4 sm:px-6 mt-12 mb-8">
+  <div className="rounded-3xl bg-white border border-[#D5DFEF] shadow-sm overflow-hidden">
+    <div className="h-1.5 w-full bg-[#005CA9]" />
+    <div className="px-5 py-7 sm:px-8 sm:py-8 text-center space-y-5">
+      <div className="grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] items-center gap-5 md:gap-4">
+        <div className="flex justify-center md:justify-start">
+          <img src="/bvdu-logo.jpeg" alt="Bharati Vidyapeeth Crest" className="h-20 w-20 sm:h-24 sm:w-24 object-contain" />
         </div>
-        <div className="font-serif text-sm sm:text-lg font-bold text-[#8B0000]">
-          (Deemed to be University), Pune, India.
+        <div className="leading-tight space-y-1 text-center">
+          <div style={{ fontFamily: "Algerian, Georgia, serif" }} className="text-2xl sm:text-3xl font-bold text-[#C40000] tracking-wide whitespace-nowrap">
+            BHARATI VIDYAPEETH
+          </div>
+          <div className="font-serif text-sm sm:text-lg font-bold text-[#8B0000]">
+            (Deemed to be University), Pune, India.
+          </div>
+          <div className="text-xs sm:text-sm font-extrabold text-[#1F1A17] pt-0.5">
+            Founder Chancellor: Dr. Patangrao Kadam
+          </div>
+          <div className="text-[10px] sm:text-[11px] font-semibold text-[#394B6B] whitespace-nowrap">
+            Accredited with &apos;A++&apos; Grade (2024) by NAAC | Category-I University Status by UGC | AACSB Member
+          </div>
         </div>
-        <div className="text-xs sm:text-sm font-extrabold text-[#1F1A17] pt-0.5">
-          Founder Chancellor: Dr. Patangrao Kadam
-        </div>
-        <div className="text-[9.5px] sm:text-[11px] font-semibold text-[#394B6B]">
-          Accredited with &apos;A++&apos; Grade (2024) by NAAC | Category-I University Status by UGC | AACSB Member
+        <div className="flex items-center justify-center md:justify-end gap-3">
+          <img src="/imed-logo.jpeg" alt="IMED Pune" className="h-11 sm:h-12 w-auto object-contain rounded-sm" />
+          <img src="/aacsb-logo.png" alt="AACSB Member" className="h-9 sm:h-10 w-auto object-contain" />
         </div>
       </div>
-      <div className="flex items-center justify-center gap-3 shrink-0">
-        <img src="/imed-logo.jpeg" alt="IMED Pune" className="h-12 sm:h-14 w-auto object-contain rounded-sm" />
-        <img src="/aacsb-logo.png" alt="AACSB Member" className="h-10 sm:h-12 w-auto object-contain" />
-      </div>
-    </div>
 
-    <div className="pt-2 space-y-0.5">
-      <div className="text-[11px] sm:text-base md:text-lg font-extrabold tracking-wide text-[#0B2C6B] uppercase">
-        INSTITUTE OF MANAGEMENT AND ENTREPRENEURSHIP DEVELOPMENT
+      <div className="pt-1 space-y-1">
+        <div className="text-xs sm:text-base md:text-lg font-extrabold tracking-wide text-[#0B2C6B] uppercase">
+          INSTITUTE OF MANAGEMENT AND ENTREPRENEURSHIP DEVELOPMENT
+        </div>
+        <div className="font-serif text-xs sm:text-sm text-[#1F1A17]">
+          Erandawane, Paud Road, Pune - 411038, Maharashtra, India
+        </div>
+        <div className="font-serif italic font-bold text-xs sm:text-sm text-[#0E1B33]">
+          &ldquo;Social Transformation Through Dynamic Education&rdquo;
+        </div>
       </div>
-      <div className="font-serif text-xs sm:text-sm text-[#1F1A17]">
-        Erandawane, Paud Road, Pune - 411038, Maharashtra, India
-      </div>
-      <div className="font-serif italic font-bold text-xs sm:text-sm text-[#0E1B33]">
-        &ldquo;Social Transformation Through Dynamic Education&rdquo;
-      </div>
-    </div>
 
-    <div className="border-t border-[#E4EBF7] pt-3 text-[11px] sm:text-xs font-serif text-[#1F1A17] space-y-1">
-      <div>
-        Phone: <a href="tel:02025425517" className="hover:underline">020 25425517</a>, <a href="tel:02025448005" className="hover:underline">25448005</a>
-        <span className="mx-2 text-[#7081A0]">|</span>
-        Fax: 020 25459231
-      </div>
-      <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-0.5">
-        <span>E-mail: <a href="mailto:imed@bharatividyapeeth.edu" className="text-[#005CA9] hover:underline">imed@bharatividyapeeth.edu</a></span>
-        <span className="hidden sm:inline text-[#7081A0]">|</span>
-        <span>Website: <a href="https://imed.bharatividyapeeth.edu" target="_blank" rel="noreferrer" className="text-[#005CA9] hover:underline">www.imed.bharatividyapeeth.edu</a></span>
+      <div className="border-t border-[#E4EBF7] pt-4 text-[11px] sm:text-xs font-serif text-[#1F1A17] space-y-1">
+        <div>
+          Phone: <a href="tel:02025425517" className="hover:underline">020 25425517</a>, <a href="tel:02025448005" className="hover:underline">25448005</a>
+          <span className="mx-2 text-[#7081A0]">|</span>
+          Fax: 020 25459231
+        </div>
+        <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-0.5">
+          <span>E-mail: <a href="mailto:imed@bharatividyapeeth.edu" className="text-[#005CA9] hover:underline">imed@bharatividyapeeth.edu</a></span>
+          <span className="hidden sm:inline text-[#7081A0]">|</span>
+          <span>Website: <a href="https://imed.bharatividyapeeth.edu" target="_blank" rel="noreferrer" className="text-[#005CA9] hover:underline">www.imed.bharatividyapeeth.edu</a></span>
+        </div>
       </div>
     </div>
   </div>
@@ -1220,6 +1225,7 @@ export default function ResQPlateApp() {
     </div>
   );
 }
+
 
 
 
