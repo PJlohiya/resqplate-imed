@@ -1,20 +1,9 @@
 {
-  "name": "resqplate",
-  "env": {
-    "production": {},
-    "preview": {}
-  },
-  "deploy": {
-    "install": "npm ci",
-    "build": "npx @aws-amplifygen3/adapter-nextjs",
-    "output_directory": ".amplify"
-  },
   "backend": {
     "auth": {
-      "appName": "resqplate",
-      "emailAndPassword": {
-        "enabled": true
-      }
+      "appName": "ResQPlate BVDU IMED",
+      "emailAndPassword": { "enabled": true },
+      "trustedOrigins": ["https://resqplate-imed.amplifyapp.com"]
     }
   }
 }
