@@ -1,0 +1,7 @@
+﻿@import "tailwindcss";
+@theme inline { --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif; --font-serif: var(--font-fraunces), ui-serif, Georgia, serif; }
+@keyframes marquee { 0% { transform: translateX(0%); } 100% { transform: translateX(-50%); } }
+.animate-marquee { display: flex; width: max-content; animation: marquee 28s linear infinite; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+body { background: #f3f6fb; color: #0e1b33; }
